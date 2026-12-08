@@ -1,0 +1,3 @@
+nombre:Amanda
+grupo:304
+promedio:9.2
